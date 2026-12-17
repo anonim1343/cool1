@@ -90,7 +90,7 @@ button.MouseButton1Click:Connect(function()
     local channel = TextChatService.TextChannels:FindFirstChild("RBXGeneral")
 
     if channel then
-        channel:SendAsync("SERVER GOT CRASHED BY ANONIM")
+        channel:SendAsync("SERVER RAIDED BY ANONIM")
         button.Text = "Отправлено!"
     else
         button.Text = "Чат недоступен"
